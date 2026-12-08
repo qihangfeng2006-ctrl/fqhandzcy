@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="北京和纽约之间的一扇门。写对那句话，才能进去。">
+  <meta name="robots" content="noindex">
+  <meta property="og:title" content="写一句话">
+  <meta property="og:description" content="北京和纽约之间的一扇门。写对那句话，才能进去。">
+  <meta property="og:type" content="website">
+  <title>写一句话</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="museum.css">
+</head>
+<body>
+  <section class="gate" id="gate">
+    <a class="skip" href="#enter">跳到那句话</a>
+    <section class="hero" id="enter">
+    <div class="sky" aria-hidden="true">
+      <div class="half bj-half"></div>
+      <div class="half ny-half"></div>
+      <div class="seam"></div>
+      <p class="ghost ghost-bj">京</p>
+      <p class="ghost ghost-ny">纽</p>
+      <span class="star s1"></span>
+      <span class="star s2"></span>
+      <span class="star s3"></span>
+      <span class="star s4"></span>
+      <span class="star s5"></span>
+      <span class="cloud c1"></span>
+      <span class="cloud c2"></span>
+      <div class="town bj-town">
+        <img class="skyline" src="sky/beijing.png" alt="">
+      </div>
+      <div class="town ny-town">
+        <img class="skyline" src="sky/new-york.png" alt="">
+      </div>
+      <div class="hang">
+        <div class="pendulum" id="swing">
+          <i class="rod"></i>
+          <div class="faces">
+            <span class="face-wrap">
+              <span class="face">
+                <i class="hour" id="bj-hour"></i>
+                <i class="minute" id="bj-min"></i>
+              </span>
+              <em>北京 <b id="bj-read">--:--</b></em>
+            </span>
+            <span class="face-wrap">
+              <span class="face ny-face">
+                <i class="hour" id="ny-hour"></i>
+                <i class="minute" id="ny-min"></i>
+              </span>
+              <em>纽约 <b id="ny-read">--:--</b></em>
+            </span>
+          </div>
+        </div>
+      </div>
+      <span class="sticker city bj">北京</span>
+      <span class="sticker city ny">纽约</span>
+      <span class="sticker heart h1">♥</span>
+      <span class="sticker heart h2">♡</span>
+    </div>
+    <div class="door">
+      <figure class="print">
+        <span class="print-well">
+          <img src="door/childhood.jpg" alt="" onerror="this.remove()">
+        </span>
+        <figcaption>you &amp; me</figcaption>
+      </figure>
+      <div class="door-copy">
+        <p class="where">北京 · 纽约</p>
+        <h1 class="heading-1">你是爱的中心</h1>
+        <p class="sub body-3">初遇那一天<br>是我们之间的秘密</p>
+        <form class="gate-form" id="gate-form" autocomplete="off" novalidate>
+          <label class="sr" for="phrase">那句话</label>
+          <input id="phrase" type="text" name="phrase" aria-label="那句话" placeholder="写在这里" autofocus>
+          <button type="submit">进来</button>
+          <p class="gate-error" role="alert" hidden></p>
+        </form>
+      </div>
+    </div>
+    </section>
+  </section>
+
+  <section class="museum" id="museum" hidden>
+    <section class="pick" id="pick">
+      <p class="where">想先看哪一边</p>
+      <div class="pick-row">
+        <button type="button" class="choice" data-room="letters">
+          <span class="choice-seal">✉</span>
+          <span class="choice-mark">信</span>
+        </button>
+        <button type="button" class="choice is-photo" data-room="wall">
+          <span class="choice-seal">▣</span>
+          <span class="choice-mark">图</span>
+        </button>
+      </div>
+    </section>
+    <header class="bar" id="bar" hidden>
+      <button type="button" class="back" id="back">←</button>
+      <nav class="rooms">
+        <button type="button" class="room" data-room="wall">图</button>
+        <button type="button" class="room" data-room="letters">信</button>
+      </nav>
+      <p class="since" id="since"></p>
+    </header>
+    <p class="preview-note" id="preview-note" hidden>现在墙上和信里是示例，放进真的截屏和信之后会换成你们的。</p>
+
+    <div class="room-view" id="view-wall" hidden>
+      <div class="wall" id="wall"></div>
+    </div>
+
+    <div class="room-view" id="view-letters" hidden>
+      <aside class="spine" id="spine"></aside>
+      <div class="desk" id="desk"></div>
+      <article class="paper" id="paper" hidden></article>
+    </div>
+  </section>
+
+  <div class="photo-intro" id="photo-intro" hidden>
+    <p class="photo-intro-call">宝宝</p>
+    <p class="photo-intro-line">你之前说我们没有合照</p>
+    <p class="photo-intro-last" id="photo-intro-last"></p>
+  </div>
+
+  <div class="flip" id="flip" hidden>
+    <div class="flip-card" id="flip-card">
+      <div class="shot-face front" id="flip-front"></div>
+      <div class="shot-face back" id="flip-back"></div>
+    </div>
+  </div>
+
+  <audio id="score" loop preload="none"></audio>
+  <button type="button" class="score-toggle" id="score-toggle" hidden aria-pressed="false" aria-label="打开音乐">
+    <span class="vinyl" aria-hidden="true"><span class="vinyl-label">♪</span></span>
+  </button>
+
+  <script src="config.js"></script>
+  <script src="content.js"></script>
+  <script src="museum.js"></script>
+</body>
+</html>
