@@ -134,12 +134,12 @@
     buildSnow();
     const page = document.getElementById("encore");
     page.hidden = false;
-    page.classList.remove("is-in", "is-a", "is-a-out", "is-b", "is-b-out", "is-c", "is-still");
+    page.classList.remove("is-in", "is-a", "is-a-out", "is-b", "is-b-out", "is-c", "is-c-out", "is-code", "is-still");
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     window.requestAnimationFrame(() => {
       page.classList.add("is-in");
       if (reduced) {
-        page.classList.add("is-a", "is-b", "is-c", "is-still");
+        page.classList.add("is-code");
         return;
       }
       window.setTimeout(() => page.classList.add("is-a"), 400);
@@ -147,6 +147,7 @@
       window.setTimeout(() => page.classList.add("is-b"), 6800);
       window.setTimeout(() => page.classList.add("is-b-out"), 11000);
       window.setTimeout(() => page.classList.add("is-c"), 13200);
+      window.setTimeout(() => page.classList.add("is-c-out", "is-code"), 20400);
     });
   }
 
