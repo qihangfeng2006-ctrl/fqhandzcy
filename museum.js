@@ -72,6 +72,7 @@
     closeLetter();
     closePhotoIntro();
     document.getElementById("pick").hidden = false;
+    placeJump();
     document.getElementById("bar").hidden = true;
     document.getElementById("view-wall").hidden = true;
     document.getElementById("view-letters").hidden = true;
@@ -81,7 +82,78 @@
     button.addEventListener("click", () => openRoom(button.dataset.room));
   });
 
+  const seenRooms = new Set();
+
+  function noteRoom(room) {
+    if (room !== "letters" && room !== "wall") return;
+    seenRooms.add(room);
+    if (seenRooms.has("letters") && seenRooms.has("wall")) {
+      document.getElementById("encore-jump").hidden = false;
+      placeJump();
+    }
+  }
+
+  function placeJump() {
+    const jump = document.getElementById("encore-jump");
+    const pick = document.getElementById("pick");
+    const intro = document.getElementById("photo-intro");
+    if (!jump || jump.hidden) return;
+    if (!pick.hidden || (intro && !intro.hidden)) {
+      jump.classList.remove("is-floating");
+      pick.appendChild(jump);
+      return;
+    }
+    jump.classList.add("is-floating");
+    document.body.appendChild(jump);
+  }
+
+  function buildSnow() {
+    const snow = document.getElementById("snow");
+    if (!snow || snow.childElementCount) return;
+    for (let i = 0; i < 42; i += 1) {
+      const flake = document.createElement("span");
+      const size = 2 + Math.random() * 5;
+      flake.className = "flake";
+      flake.style.left = `${Math.random() * 100}%`;
+      flake.style.top = `${Math.random() * 100}%`;
+      flake.style.width = `${size}px`;
+      flake.style.height = `${size}px`;
+      flake.style.opacity = `${0.35 + Math.random() * 0.55}`;
+      flake.style.animationDuration = `${11 + Math.random() * 14}s`;
+      flake.style.animationDelay = `${-Math.random() * 18}s`;
+      flake.style.setProperty("--drift", `${-36 + Math.random() * 72}px`);
+      snow.appendChild(flake);
+    }
+  }
+
+  function openEncore() {
+    closePhoto();
+    closeLetter();
+    closePhotoIntro();
+    document.getElementById("encore-jump").hidden = true;
+    buildSnow();
+    const page = document.getElementById("encore");
+    page.hidden = false;
+    page.classList.remove("is-in", "is-a", "is-a-out", "is-b", "is-b-out", "is-c", "is-still");
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.requestAnimationFrame(() => {
+      page.classList.add("is-in");
+      if (reduced) {
+        page.classList.add("is-a", "is-b", "is-c", "is-still");
+        return;
+      }
+      window.setTimeout(() => page.classList.add("is-a"), 400);
+      window.setTimeout(() => page.classList.add("is-a-out"), 4600);
+      window.setTimeout(() => page.classList.add("is-b"), 6800);
+      window.setTimeout(() => page.classList.add("is-b-out"), 11000);
+      window.setTimeout(() => page.classList.add("is-c"), 13200);
+    });
+  }
+
+  document.getElementById("encore-jump").addEventListener("click", openEncore);
+
   function openRoom(room) {
+    noteRoom(room);
     const wallView = document.getElementById("view-wall");
     const enteringWall = room === "wall" && wallView.hidden;
     if (room !== "wall") closePhotoIntro();
@@ -142,6 +214,7 @@
         if (token !== introToken) return;
         intro.hidden = true;
         intro.classList.remove("is-in", "is-gone", "is-next", "is-mid", "is-last", "is-out");
+        placeJump();
       }, fade);
     }, hold);
   }
