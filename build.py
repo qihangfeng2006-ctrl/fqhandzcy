@@ -308,7 +308,10 @@ def main():
     header = (
         "// 由 build.py 生成。改信请编辑 letters.md，改照片和句子请编辑 photos.csv，然后重新运行 build.py。\n"
     )
-    OUT.write_text(header + "window.MUSEUM = " + payload + ";\n", encoding="utf-8")
+    text = header + "window.MUSEUM = " + payload + ";\n"
+    tmp = OUT.with_suffix(".js.tmp")
+    tmp.write_text(text, encoding="utf-8")
+    tmp.replace(OUT)
     photo_count = sum(len(day["photos"]) for day in days)
     print(f"信封 {sum(1 for day in days if day['letter'])} 封，已归类照片 {photo_count} 张。")
     if pending:

@@ -13,7 +13,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="museum.css">
+  <meta http-equiv="Cache-Control" content="no-cache">
+  <link rel="stylesheet" href="museum.css?v=1213e">
 </head>
 <body>
   <section class="gate" id="gate">
@@ -141,9 +142,10 @@
   </div>
 
   <div class="flip" id="flip" hidden>
-    <div class="flip-card" id="flip-card">
-      <div class="shot-face front" id="flip-front"></div>
-      <div class="shot-face back" id="flip-back"></div>
+    <div class="flip-stage" id="flip-card">
+      <figure class="flip-photo" id="flip-front"></figure>
+      <aside class="flip-note" id="flip-back"></aside>
+      <p class="flip-hint" id="flip-hint">再点照片，看这张的字</p>
     </div>
   </div>
 
@@ -152,8 +154,23 @@
     <p class="encore-line encore-a">我们的故事未完待续，</p>
     <p class="encore-line encore-b">就从此刻开始，</p>
     <p class="encore-line encore-c">你好张楚玥我是冯启航。</p>
+    <p class="encore-line encore-d">现在请问，你的呢？</p>
     <figure class="encore-qr">
-      <img src="door/code.svg" alt="扫码，在手机上看那张照片">
+      <span class="qr-deco qr-star q1" aria-hidden="true"></span>
+      <span class="qr-deco qr-star q2" aria-hidden="true"></span>
+      <span class="qr-deco qr-star q3" aria-hidden="true"></span>
+      <span class="qr-deco qr-dot q4" aria-hidden="true"></span>
+      <span class="qr-deco qr-dot q5" aria-hidden="true"></span>
+      <span class="qr-deco qr-heart q6" aria-hidden="true"></span>
+      <span class="qr-deco qr-flake q7" aria-hidden="true"></span>
+      <span class="qr-deco qr-flake q8" aria-hidden="true"></span>
+      <span class="qr-deco qr-flake q9" aria-hidden="true"></span>
+      <span class="qr-deco qr-flake q10" aria-hidden="true"></span>
+      <span class="qr-deco qr-flake q11" aria-hidden="true"></span>
+      <span class="qr-deco qr-flake q12" aria-hidden="true"></span>
+      <div class="qr-frame">
+        <img src="door/code.svg" alt="扫码，在手机上看那张照片">
+      </div>
     </figure>
   </section>
 
@@ -162,8 +179,8 @@
     <span class="vinyl" aria-hidden="true"><span class="vinyl-label">♪</span></span>
   </button>
 
-  <script src="config.js"></script>
-  <script src="content.js"></script>
-  <script src="museum.js"></script>
+  <script src="config.js?v=1213e"></script>
+  <script src="content.js?v=1213e"></script>
+  <script src="museum.js?v=1213e"></script>
 </body>
 </html>

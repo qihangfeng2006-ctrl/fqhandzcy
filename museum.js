@@ -47,6 +47,7 @@
       }
       if (gate.classList.contains("is-leaving")) return;
       startScore();
+      enterFullscreen();
       gate.classList.add("is-leaving");
       window.scrollTo(0, 0);
       museum.hidden = false;
@@ -87,24 +88,25 @@
   function noteRoom(room) {
     if (room !== "letters" && room !== "wall") return;
     seenRooms.add(room);
-    if (seenRooms.has("letters") && seenRooms.has("wall")) {
-      document.getElementById("encore-jump").hidden = false;
-      placeJump();
-    }
+    placeJump();
   }
 
   function placeJump() {
     const jump = document.getElementById("encore-jump");
     const pick = document.getElementById("pick");
     const intro = document.getElementById("photo-intro");
-    if (!jump || jump.hidden) return;
-    if (!pick.hidden || (intro && !intro.hidden)) {
+    if (!jump) return;
+    const ready = seenRooms.has("letters") && seenRooms.has("wall");
+    const onPick = pick && !pick.hidden && !(intro && !intro.hidden);
+    if (!ready || !onPick) {
+      jump.hidden = true;
       jump.classList.remove("is-floating");
-      pick.appendChild(jump);
+      if (pick) pick.appendChild(jump);
       return;
     }
-    jump.classList.add("is-floating");
-    document.body.appendChild(jump);
+    jump.hidden = false;
+    jump.classList.remove("is-floating");
+    pick.appendChild(jump);
   }
 
   function buildSnow() {
@@ -134,7 +136,19 @@
     buildSnow();
     const page = document.getElementById("encore");
     page.hidden = false;
-    page.classList.remove("is-in", "is-a", "is-a-out", "is-b", "is-b-out", "is-c", "is-c-out", "is-code", "is-still");
+    page.classList.remove(
+      "is-in",
+      "is-a",
+      "is-a-out",
+      "is-b",
+      "is-b-out",
+      "is-c",
+      "is-c-out",
+      "is-d",
+      "is-d-out",
+      "is-code",
+      "is-still"
+    );
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     window.requestAnimationFrame(() => {
       page.classList.add("is-in");
@@ -147,14 +161,15 @@
       window.setTimeout(() => page.classList.add("is-b"), 6800);
       window.setTimeout(() => page.classList.add("is-b-out"), 11000);
       window.setTimeout(() => page.classList.add("is-c"), 13200);
-      window.setTimeout(() => page.classList.add("is-c-out", "is-code"), 20400);
+      window.setTimeout(() => page.classList.add("is-c-out"), 20400);
+      window.setTimeout(() => page.classList.add("is-d"), 22600);
+      window.setTimeout(() => page.classList.add("is-d-out", "is-code"), 27800);
     });
   }
 
   document.getElementById("encore-jump").addEventListener("click", openEncore);
 
   function openRoom(room) {
-    noteRoom(room);
     const wallView = document.getElementById("view-wall");
     const enteringWall = room === "wall" && wallView.hidden;
     if (room !== "wall") closePhotoIntro();
@@ -165,6 +180,7 @@
     });
     wallView.hidden = room !== "wall";
     document.getElementById("view-letters").hidden = room !== "letters";
+    noteRoom(room);
     if (enteringWall) playPhotoIntro();
   }
 
@@ -184,9 +200,8 @@
     const intro = document.getElementById("photo-intro");
     const last = document.getElementById("photo-intro-last");
     const token = ++introToken;
-    const count = givenPhotoCount();
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    last.textContent = `其实我们已经有了${count}张了`;
+    last.textContent = "其实我们已经有了1444张了";
     intro.hidden = false;
     intro.classList.remove("is-in", "is-gone", "is-next", "is-mid", "is-last", "is-out");
     const step = (name) => () => {
@@ -237,7 +252,14 @@
   flip.addEventListener("click", (event) => {
     if (event.target === flip) closePhoto();
   });
-  flipCard.addEventListener("click", (event) => {
+  const flipFront = document.getElementById("flip-front");
+  const flipBack = document.getElementById("flip-back");
+  const flipHint = document.getElementById("flip-hint");
+  flipFront.addEventListener("click", (event) => {
+    event.stopPropagation();
+    togglePhotoNote();
+  });
+  flipBack.addEventListener("click", (event) => {
     const toLetter = event.target.closest("[data-open-letter]");
     if (toLetter) {
       event.stopPropagation();
@@ -247,8 +269,15 @@
       if (index >= 0) showLetter(index);
       return;
     }
-    flipCard.classList.toggle("is-turned");
+    event.stopPropagation();
+    togglePhotoNote();
   });
+  if (flipHint) {
+    flipHint.addEventListener("click", (event) => {
+      event.stopPropagation();
+      togglePhotoNote();
+    });
+  }
 
   spine.addEventListener("click", (event) => {
     const button = event.target.closest("button");
@@ -316,25 +345,41 @@
     if (!photo) return;
     const front = document.getElementById("flip-front");
     const back = document.getElementById("flip-back");
-    const note = photo.note || monthDay(date);
+    const hint = document.getElementById("flip-hint");
+    const note = (photo.note || "").trim();
     const letterLink = day.letter
       ? `<button type="button" class="back-link" data-open-letter="${date}">这天的信</button>`
       : "";
-    back.innerHTML = `<p class="back-note">${escapeHtml(note)}</p><p class="back-date">第 ${dayNumber(date)} 天 · ${monthDay(date)}</p>${letterLink}`;
+    back.innerHTML =
+      `<p class="back-note">${escapeHtml(note || "这张还没有写字")}</p>` +
+      `<p class="back-date">第 ${dayNumber(date)} 天 · ${monthDay(date)}</p>` +
+      letterLink;
     if (photo.src) {
-      front.innerHTML = `<img src="${photo.src}" alt=""><small>点一下，看背面</small>`;
-      flipCard.classList.remove("is-turned");
+      front.innerHTML = `<img src="${photo.src}" alt="">`;
+      flipCard.classList.remove("is-note");
+      if (hint) hint.textContent = "再点照片，看这张的字";
     } else {
       front.innerHTML = "";
-      flipCard.classList.add("is-turned");
+      flipCard.classList.add("is-note");
+      if (hint) hint.textContent = "再点文本框，回到照片";
     }
     flip.hidden = false;
     wall.classList.add("is-paused");
   }
 
+  function togglePhotoNote() {
+    const hint = document.getElementById("flip-hint");
+    const showNote = !flipCard.classList.contains("is-note");
+    flipCard.classList.toggle("is-note", showNote);
+    if (hint) {
+      hint.textContent = showNote ? "再点文本框，回到照片" : "再点照片，看这张的字";
+    }
+  }
+
   function closePhoto() {
     flip.hidden = true;
     wall.classList.remove("is-paused");
+    flipCard.classList.remove("is-note");
   }
 
   function buildSpine() {
@@ -523,6 +568,16 @@
     void gate.offsetWidth;
     gate.classList.add("is-wrong");
     input.focus();
+  }
+
+  function enterFullscreen() {
+    const root = document.documentElement;
+    const request =
+      root.requestFullscreen ||
+      root.webkitRequestFullscreen ||
+      root.msRequestFullscreen;
+    if (!request) return;
+    Promise.resolve(request.call(root)).catch(() => {});
   }
 
   function startScore() {

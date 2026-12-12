@@ -13,12 +13,12 @@ window.MUSEUM = {
         {
           "src": "photos/47603.jpeg",
           "thumb": "thumbs/47603.jpg",
-          "note": ""
+          "note": "第一天"
         },
         {
           "src": "photos/IMG_1551.png",
           "thumb": "thumbs/IMG_1551.jpg",
-          "note": ""
+          "note": "落地啦"
         }
       ]
     },
@@ -34,7 +34,7 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_1684.png",
           "thumb": "thumbs/IMG_1684.jpg",
-          "note": ""
+          "note": "呆萌收拾衣服中"
         }
       ]
     },
@@ -55,12 +55,12 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_1878.png",
           "thumb": "thumbs/IMG_1878.jpg",
-          "note": ""
+          "note": "这个鼻涕是啥意思"
         },
         {
           "src": "photos/IMG_1929.png",
           "thumb": "thumbs/IMG_1929.jpg",
-          "note": ""
+          "note": "108天拉钩"
         }
       ]
     },
@@ -76,7 +76,7 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_1961.png",
           "thumb": "thumbs/IMG_1961.jpg",
-          "note": ""
+          "note": "出门遛狗中"
         }
       ]
     },
@@ -92,17 +92,17 @@ window.MUSEUM = {
         {
           "src": "photos/59202.jpeg",
           "thumb": "thumbs/59202.jpg",
-          "note": ""
+          "note": "粉色杯子善良登场"
         },
         {
           "src": "photos/IMG_2034.png",
           "thumb": "thumbs/IMG_2034.jpg",
-          "note": ""
+          "note": "蓝色小强强"
         },
         {
           "src": "photos/IMG_2049.png",
           "thumb": "thumbs/IMG_2049.jpg",
-          "note": ""
+          "note": "你的早上好！"
         }
       ]
     },
@@ -113,27 +113,27 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_2054.png",
           "thumb": "thumbs/IMG_2054.jpg",
-          "note": ""
+          "note": "亲亲！"
         },
         {
           "src": "photos/IMG_2057.png",
           "thumb": "thumbs/IMG_2057.jpg",
-          "note": ""
+          "note": "展示美甲。"
         },
         {
           "src": "photos/IMG_2077.png",
           "thumb": "thumbs/IMG_2077.jpg",
-          "note": ""
+          "note": "你的晚上好！"
         },
         {
           "src": "photos/IMG_2086.png",
           "thumb": "thumbs/IMG_2086.jpg",
-          "note": ""
+          "note": "天知道你有多可爱"
         },
         {
           "src": "photos/IMG_2087.png",
           "thumb": "thumbs/IMG_2087.jpg",
-          "note": ""
+          "note": "生日周启动！"
         }
       ]
     },
@@ -144,22 +144,22 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_2090.png",
           "thumb": "thumbs/IMG_2090.jpg",
-          "note": ""
+          "note": "美美的出发啦"
         },
         {
           "src": "photos/IMG_2123.png",
           "thumb": "thumbs/IMG_2123.jpg",
-          "note": ""
+          "note": "去银行"
         },
         {
           "src": "photos/IMG_2126.png",
           "thumb": "thumbs/IMG_2126.jpg",
-          "note": ""
+          "note": "展示驾照"
         },
         {
           "src": "photos/IMG_2131.png",
           "thumb": "thumbs/IMG_2131.jpg",
-          "note": ""
+          "note": "请我喝点高端水"
         }
       ]
     },
@@ -170,17 +170,17 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_2164.png",
           "thumb": "thumbs/IMG_2164.jpg",
-          "note": ""
+          "note": "啊啊啊啊！"
         },
         {
           "src": "photos/IMG_2166.png",
           "thumb": "thumbs/IMG_2166.jpg",
-          "note": ""
+          "note": "可爱"
         },
         {
           "src": "photos/IMG_2173.png",
           "thumb": "thumbs/IMG_2173.jpg",
-          "note": ""
+          "note": "懵逼中也很可爱"
         }
       ]
     },
@@ -191,7 +191,7 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_2183.png",
           "thumb": "thumbs/IMG_2183.jpg",
-          "note": ""
+          "note": "大眼睛大眼睛"
         }
       ]
     },
@@ -202,27 +202,27 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_2233.png",
           "thumb": "thumbs/IMG_2233.jpg",
-          "note": ""
+          "note": "在吃一顿，和朋友"
         },
         {
           "src": "photos/IMG_2234.png",
           "thumb": "thumbs/IMG_2234.jpg",
-          "note": ""
+          "note": "生日，快乐！"
         },
         {
           "src": "photos/IMG_2236.png",
           "thumb": "thumbs/IMG_2236.jpg",
-          "note": ""
+          "note": "嘻嘻"
         },
         {
           "src": "photos/IMG_2241.png",
           "thumb": "thumbs/IMG_2241.jpg",
-          "note": ""
+          "note": "祝你生日快乐"
         },
         {
           "src": "photos/IMG_2254.png",
           "thumb": "thumbs/IMG_2254.jpg",
-          "note": ""
+          "note": "对不起啦"
         }
       ]
     },
@@ -233,12 +233,12 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_2269.png",
           "thumb": "thumbs/IMG_2269.jpg",
-          "note": ""
+          "note": "成姑奶奶了"
         },
         {
           "src": "photos/IMG_2270.png",
           "thumb": "thumbs/IMG_2270.jpg",
-          "note": ""
+          "note": "不好意思，骚和美都占上了"
         }
       ]
     },
@@ -249,7 +249,7 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_2300.png",
           "thumb": "thumbs/IMG_2300.jpg",
-          "note": ""
+          "note": "嘻嘻"
         }
       ]
     },
@@ -260,27 +260,27 @@ window.MUSEUM = {
         {
           "src": "photos/3be55a3cc526b2b99ae40a7947111dd1.png",
           "thumb": "thumbs/3be55a3cc526b2b99ae40a7947111dd1.jpg",
-          "note": ""
+          "note": "今晚月色真美"
         },
         {
           "src": "photos/69008.jpeg",
           "thumb": "thumbs/69008.jpg",
-          "note": ""
+          "note": "今日，阳光正好"
         },
         {
           "src": "photos/dd843799a7e4fff4518f03609986ec75.png",
           "thumb": "thumbs/dd843799a7e4fff4518f03609986ec75.jpg",
-          "note": ""
+          "note": "这个咬舌头，真的太犯规了吧"
         },
         {
           "src": "photos/IMG_2356.png",
           "thumb": "thumbs/IMG_2356.jpg",
-          "note": ""
+          "note": "化个妆"
         },
         {
           "src": "photos/IMG_2360.png",
           "thumb": "thumbs/IMG_2360.jpg",
-          "note": ""
+          "note": "哈哈哈哈这张在干啥"
         }
       ]
     },
@@ -291,22 +291,22 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_2370.png",
           "thumb": "thumbs/IMG_2370.jpg",
-          "note": ""
+          "note": "我又欺负你了吗"
         },
         {
           "src": "photos/IMG_2374.png",
           "thumb": "thumbs/IMG_2374.jpg",
-          "note": ""
+          "note": "张大袋鼠"
         },
         {
           "src": "photos/IMG_2375.png",
           "thumb": "thumbs/IMG_2375.jpg",
-          "note": ""
+          "note": "刷个牙"
         },
         {
           "src": "photos/IMG_2385.png",
           "thumb": "thumbs/IMG_2385.jpg",
-          "note": ""
+          "note": "睡着了，偷偷亲一下"
         }
       ]
     },
@@ -317,7 +317,7 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_2390.png",
           "thumb": "thumbs/IMG_2390.jpg",
-          "note": ""
+          "note": "可爱死了"
         }
       ]
     },
@@ -328,7 +328,7 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_2414.png",
           "thumb": "thumbs/IMG_2414.jpg",
-          "note": ""
+          "note": "这张也好美"
         }
       ]
     },
@@ -339,7 +339,7 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_2435.png",
           "thumb": "thumbs/IMG_2435.jpg",
-          "note": ""
+          "note": "想我了吗"
         }
       ]
     },
@@ -350,17 +350,17 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_2466.png",
           "thumb": "thumbs/IMG_2466.jpg",
-          "note": ""
+          "note": "你学习的样子，好帅"
         },
         {
           "src": "photos/IMG_2468.png",
           "thumb": "thumbs/IMG_2468.jpg",
-          "note": ""
+          "note": "雷霆"
         },
         {
           "src": "photos/IMG_2469.png",
           "thumb": "thumbs/IMG_2469.jpg",
-          "note": ""
+          "note": "今日晴转雨"
         }
       ]
     },
@@ -371,22 +371,22 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_2488.png",
           "thumb": "thumbs/IMG_2488.jpg",
-          "note": ""
+          "note": "胡子大叔？"
         },
         {
           "src": "photos/IMG_2491.png",
           "thumb": "thumbs/IMG_2491.jpg",
-          "note": ""
+          "note": "还没意识到今天有多累"
         },
         {
           "src": "photos/IMG_2509.png",
           "thumb": "thumbs/IMG_2509.jpg",
-          "note": ""
+          "note": "哭哭中"
         },
         {
           "src": "photos/IMG_2510.png",
           "thumb": "thumbs/IMG_2510.jpg",
-          "note": ""
+          "note": "打电话很卡，舍友纯脑瘫，弟弟不上学，小组找不到人，舍友的暧昧对象更是个有病。"
         }
       ]
     },
@@ -397,7 +397,7 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_2543.png",
           "thumb": "thumbs/IMG_2543.jpg",
-          "note": ""
+          "note": "还有78天"
         }
       ]
     },
@@ -408,7 +408,7 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_2573.png",
           "thumb": "thumbs/IMG_2573.jpg",
-          "note": ""
+          "note": "小黄闪亮登场"
         }
       ]
     },
@@ -419,17 +419,17 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_2604.png",
           "thumb": "thumbs/IMG_2604.jpg",
-          "note": ""
+          "note": "亲亲again"
         },
         {
           "src": "photos/IMG_2609.png",
           "thumb": "thumbs/IMG_2609.jpg",
-          "note": ""
+          "note": "你！"
         },
         {
           "src": "photos/IMG_2613.png",
           "thumb": "thumbs/IMG_2613.jpg",
-          "note": ""
+          "note": "哈哈吃东西"
         }
       ]
     },
@@ -445,7 +445,7 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_2647.png",
           "thumb": "thumbs/IMG_2647.jpg",
-          "note": ""
+          "note": "可爱呀"
         }
       ]
     },
@@ -456,17 +456,17 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_2660.png",
           "thumb": "thumbs/IMG_2660.jpg",
-          "note": ""
+          "note": "纽约的一个雨天"
         },
         {
           "src": "photos/IMG_2664.png",
           "thumb": "thumbs/IMG_2664.jpg",
-          "note": ""
+          "note": "我又惹你生气了？"
         },
         {
           "src": "photos/IMG_2668.png",
           "thumb": "thumbs/IMG_2668.jpg",
-          "note": ""
+          "note": "天黑请闭眼，一个月快乐"
         }
       ]
     },
@@ -477,12 +477,12 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_2687.png",
           "thumb": "thumbs/IMG_2687.jpg",
-          "note": ""
+          "note": "偷偷看我，让我发现了吧"
         },
         {
           "src": "photos/IMG_2704.png",
           "thumb": "thumbs/IMG_2704.jpg",
-          "note": ""
+          "note": "可爱！！！！！！"
         }
       ]
     },
@@ -493,27 +493,27 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_2713.png",
           "thumb": "thumbs/IMG_2713.jpg",
-          "note": ""
+          "note": "这是咋了"
         },
         {
           "src": "photos/IMG_2717.png",
           "thumb": "thumbs/IMG_2717.jpg",
-          "note": ""
+          "note": "健身回来"
         },
         {
           "src": "photos/IMG_2720.png",
           "thumb": "thumbs/IMG_2720.jpg",
-          "note": ""
+          "note": "差点以为没工作了吓坏了"
         },
         {
           "src": "photos/IMG_2721.png",
           "thumb": "thumbs/IMG_2721.jpg",
-          "note": ""
+          "note": "嘟嘟嘟"
         },
         {
           "src": "photos/IMG_2748.png",
           "thumb": "thumbs/IMG_2748.jpg",
-          "note": ""
+          "note": "加拿大出发"
         }
       ]
     },
@@ -524,7 +524,7 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_2812.png",
           "thumb": "thumbs/IMG_2812.jpg",
-          "note": ""
+          "note": "祝你好梦"
         }
       ]
     },
@@ -535,27 +535,27 @@ window.MUSEUM = {
         {
           "src": "photos/79527.jpeg",
           "thumb": "thumbs/79527.jpg",
-          "note": ""
+          "note": "恭喜冯启航获得最佳好老公奖"
         },
         {
           "src": "photos/IMG_2818.png",
           "thumb": "thumbs/IMG_2818.jpg",
-          "note": ""
+          "note": "北美第一天"
         },
         {
           "src": "photos/IMG_2946.png",
           "thumb": "thumbs/IMG_2946.jpg",
-          "note": ""
+          "note": "咋笑这么开心"
         },
         {
           "src": "photos/IMG_2948.png",
           "thumb": "thumbs/IMG_2948.jpg",
-          "note": ""
+          "note": "嘻嘻"
         },
         {
           "src": "photos/IMG_2949.png",
           "thumb": "thumbs/IMG_2949.jpg",
-          "note": ""
+          "note": "假装生气？"
         }
       ]
     },
@@ -566,17 +566,17 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_2950.png",
           "thumb": "thumbs/IMG_2950.jpg",
-          "note": ""
+          "note": "展示下颌线"
         },
         {
           "src": "photos/IMG_3114.png",
           "thumb": "thumbs/IMG_3114.jpg",
-          "note": ""
+          "note": "深夜聊天中"
         },
         {
           "src": "photos/IMG_3115.png",
           "thumb": "thumbs/IMG_3115.jpg",
-          "note": ""
+          "note": "大哥睡着了"
         },
         {
           "src": "photos/IMG_3116.png",
@@ -592,12 +592,12 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_3117.png",
           "thumb": "thumbs/IMG_3117.jpg",
-          "note": ""
+          "note": "现在已经是上厕所都要汇报的关系了"
         },
         {
           "src": "photos/IMG_3118.png",
           "thumb": "thumbs/IMG_3118.jpg",
-          "note": ""
+          "note": "还没拉完"
         }
       ]
     },
@@ -608,7 +608,7 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_3224.png",
           "thumb": "thumbs/IMG_3224.jpg",
-          "note": ""
+          "note": "撅小嘴"
         }
       ]
     },
@@ -629,22 +629,22 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_3268.png",
           "thumb": "thumbs/IMG_3268.jpg",
-          "note": ""
+          "note": "可爱"
         },
         {
           "src": "photos/IMG_3269.png",
           "thumb": "thumbs/IMG_3269.jpg",
-          "note": ""
+          "note": "可爱至极"
         },
         {
           "src": "photos/IMG_3275.png",
           "thumb": "thumbs/IMG_3275.jpg",
-          "note": ""
+          "note": "嘿嘿"
         },
         {
           "src": "photos/IMG_3277.png",
           "thumb": "thumbs/IMG_3277.jpg",
-          "note": ""
+          "note": "一起入眠"
         }
       ]
     },
@@ -655,17 +655,17 @@ window.MUSEUM = {
         {
           "src": "photos/83942.jpeg",
           "thumb": "thumbs/83942.jpg",
-          "note": ""
+          "note": "展示天资"
         },
         {
           "src": "photos/IMG_3298.png",
           "thumb": "thumbs/IMG_3298.jpg",
-          "note": ""
+          "note": "我刚走，你要去了"
         },
         {
           "src": "photos/IMG_3306.png",
           "thumb": "thumbs/IMG_3306.jpg",
-          "note": ""
+          "note": "大眼珠子有点痒"
         },
         {
           "src": "photos/IMG_3325.png",
@@ -681,62 +681,62 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_3340.png",
           "thumb": "thumbs/IMG_3340.jpg",
-          "note": ""
+          "note": "可爱小野猫"
         },
         {
           "src": "photos/IMG_3341.png",
           "thumb": "thumbs/IMG_3341.jpg",
-          "note": ""
+          "note": "化妆步骤"
         },
         {
           "src": "photos/IMG_3344.png",
           "thumb": "thumbs/IMG_3344.jpg",
-          "note": ""
+          "note": "步骤1"
         },
         {
           "src": "photos/IMG_3345.png",
           "thumb": "thumbs/IMG_3345.jpg",
-          "note": ""
+          "note": "步骤2"
         },
         {
           "src": "photos/IMG_3346.png",
           "thumb": "thumbs/IMG_3346.jpg",
-          "note": ""
+          "note": "步骤3"
         },
         {
           "src": "photos/IMG_3347.png",
           "thumb": "thumbs/IMG_3347.jpg",
-          "note": ""
+          "note": "步骤4"
         },
         {
           "src": "photos/IMG_3350.png",
           "thumb": "thumbs/IMG_3350.jpg",
-          "note": ""
+          "note": "毕业服"
         },
         {
           "src": "photos/IMG_3351.png",
           "thumb": "thumbs/IMG_3351.jpg",
-          "note": ""
+          "note": "简直美翻了"
         },
         {
           "src": "photos/IMG_3352.png",
           "thumb": "thumbs/IMG_3352.jpg",
-          "note": ""
+          "note": "可惜我去不了"
         },
         {
           "src": "photos/IMG_3353.png",
           "thumb": "thumbs/IMG_3353.jpg",
-          "note": ""
+          "note": "想参加你的毕业典礼"
         },
         {
           "src": "photos/IMG_3373.png",
           "thumb": "thumbs/IMG_3373.jpg",
-          "note": ""
+          "note": "被朋友家的狗欺负了！"
         },
         {
           "src": "photos/IMG_3376.png",
           "thumb": "thumbs/IMG_3376.jpg",
-          "note": ""
+          "note": "小狗狗立大功"
         }
       ]
     },
@@ -747,77 +747,77 @@ window.MUSEUM = {
         {
           "src": "photos/85198.jpeg",
           "thumb": "thumbs/85198.jpg",
-          "note": ""
+          "note": "单手开车的女人最帅了"
         },
         {
           "src": "photos/IMG_3390.png",
           "thumb": "thumbs/IMG_3390.jpg",
-          "note": ""
+          "note": "还要多说什么"
         },
         {
           "src": "photos/IMG_3391.png",
           "thumb": "thumbs/IMG_3391.jpg",
-          "note": ""
+          "note": "！"
         },
         {
           "src": "photos/IMG_3398.png",
           "thumb": "thumbs/IMG_3398.jpg",
-          "note": ""
+          "note": "！！"
         },
         {
           "src": "photos/IMG_3400.png",
           "thumb": "thumbs/IMG_3400.jpg",
-          "note": ""
+          "note": "！！！"
         },
         {
           "src": "photos/IMG_3401.png",
           "thumb": "thumbs/IMG_3401.jpg",
-          "note": ""
+          "note": "！！！！"
         },
         {
           "src": "photos/IMG_3404.png",
           "thumb": "thumbs/IMG_3404.jpg",
-          "note": ""
+          "note": "！！！！！"
         },
         {
           "src": "photos/IMG_3405.png",
           "thumb": "thumbs/IMG_3405.jpg",
-          "note": ""
+          "note": "！！！！！！"
         },
         {
           "src": "photos/IMG_3407.png",
           "thumb": "thumbs/IMG_3407.jpg",
-          "note": ""
+          "note": "！！！！！！！"
         },
         {
           "src": "photos/IMG_3409.png",
           "thumb": "thumbs/IMG_3409.jpg",
-          "note": ""
+          "note": "！！！！！！！！！"
         },
         {
           "src": "photos/IMG_3418.png",
           "thumb": "thumbs/IMG_3418.jpg",
-          "note": ""
+          "note": "帅哭了！"
         },
         {
           "src": "photos/IMG_3420.png",
           "thumb": "thumbs/IMG_3420.jpg",
-          "note": ""
+          "note": "犯规！"
         },
         {
           "src": "photos/IMG_3421.png",
           "thumb": "thumbs/IMG_3421.jpg",
-          "note": ""
+          "note": "犯规犯规！"
         },
         {
           "src": "photos/IMG_3422.png",
           "thumb": "thumbs/IMG_3422.jpg",
-          "note": ""
+          "note": "大面膜子"
         },
         {
           "src": "photos/IMG_3456.png",
           "thumb": "thumbs/IMG_3456.jpg",
-          "note": ""
+          "note": "依旧美神降临"
         }
       ]
     },
@@ -828,37 +828,37 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_3475.png",
           "thumb": "thumbs/IMG_3475.jpg",
-          "note": ""
+          "note": "这一组面光，将老婆大人完美的肌肤展现的十分彻底"
         },
         {
           "src": "photos/IMG_3476.png",
           "thumb": "thumbs/IMG_3476.jpg",
-          "note": ""
+          "note": "不多说"
         },
         {
           "src": "photos/IMG_3477.png",
           "thumb": "thumbs/IMG_3477.jpg",
-          "note": ""
+          "note": "已经给小冯强美呆了"
         },
         {
           "src": "photos/IMG_3481.png",
           "thumb": "thumbs/IMG_3481.jpg",
-          "note": ""
+          "note": "准备吃酸奶"
         },
         {
           "src": "photos/IMG_3483.png",
           "thumb": "thumbs/IMG_3483.jpg",
-          "note": ""
+          "note": "酸奶沾到嘴上了"
         },
         {
           "src": "photos/IMG_3486.png",
           "thumb": "thumbs/IMG_3486.jpg",
-          "note": ""
+          "note": "要喂我吃，喂我吃完喂小狗，哦原来我就是小狗"
         },
         {
           "src": "photos/IMG_3509.png",
           "thumb": "thumbs/IMG_3509.jpg",
-          "note": ""
+          "note": "早上好呀"
         }
       ]
     },
@@ -869,7 +869,7 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_3523.png",
           "thumb": "thumbs/IMG_3523.jpg",
-          "note": ""
+          "note": "姐姐为何如此哀怨"
         }
       ]
     },
@@ -880,27 +880,27 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_3528.png",
           "thumb": "thumbs/IMG_3528.jpg",
-          "note": ""
+          "note": "嗯嗯~~啊啊啊~~"
         },
         {
           "src": "photos/IMG_3531.png",
           "thumb": "thumbs/IMG_3531.jpg",
-          "note": ""
+          "note": "badbad"
         },
         {
           "src": "photos/IMG_3537.png",
           "thumb": "thumbs/IMG_3537.jpg",
-          "note": ""
+          "note": "哎呀"
         },
         {
           "src": "photos/IMG_3554.png",
           "thumb": "thumbs/IMG_3554.jpg",
-          "note": ""
+          "note": "准备开始辩论"
         },
         {
           "src": "photos/IMG_3557.png",
           "thumb": "thumbs/IMG_3557.jpg",
-          "note": ""
+          "note": "对抗路情侣的初次debate"
         }
       ]
     },
@@ -911,32 +911,32 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_3566.png",
           "thumb": "thumbs/IMG_3566.jpg",
-          "note": ""
+          "note": "这次可以亲手给你剥橘子"
         },
         {
           "src": "photos/IMG_3568.png",
           "thumb": "thumbs/IMG_3568.jpg",
-          "note": ""
+          "note": "不要憋死自己呀！"
         },
         {
           "src": "photos/IMG_3573.png",
           "thumb": "thumbs/IMG_3573.jpg",
-          "note": ""
+          "note": "再也不大狗大狗叫叫叫了"
         },
         {
           "src": "photos/IMG_3576.png",
           "thumb": "thumbs/IMG_3576.jpg",
-          "note": ""
+          "note": "这是在干啥"
         },
         {
           "src": "photos/IMG_3579.png",
           "thumb": "thumbs/IMG_3579.jpg",
-          "note": ""
+          "note": "自己看看自己可爱成啥样了"
         },
         {
           "src": "photos/IMG_3595.png",
           "thumb": "thumbs/IMG_3595.jpg",
-          "note": ""
+          "note": "早安嘻嘻"
         }
       ]
     },
@@ -947,12 +947,12 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_3603.png",
           "thumb": "thumbs/IMG_3603.jpg",
-          "note": ""
+          "note": "现在就出发好看吗"
         },
         {
           "src": "photos/IMG_3624.png",
           "thumb": "thumbs/IMG_3624.jpg",
-          "note": ""
+          "note": "weee投资酸奶碗一份，还是宝宝会搭配"
         }
       ]
     },
@@ -963,27 +963,27 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_3626.png",
           "thumb": "thumbs/IMG_3626.jpg",
-          "note": ""
+          "note": "好像今天的有点酸"
         },
         {
           "src": "photos/IMG_3628.png",
           "thumb": "thumbs/IMG_3628.jpg",
-          "note": ""
+          "note": "又假装生气了"
         },
         {
           "src": "photos/IMG_3629.png",
           "thumb": "thumbs/IMG_3629.jpg",
-          "note": ""
+          "note": "日常散发可爱中"
         },
         {
           "src": "photos/IMG_3636.png",
           "thumb": "thumbs/IMG_3636.jpg",
-          "note": ""
+          "note": "想我啦"
         },
         {
           "src": "photos/IMG_3638.png",
           "thumb": "thumbs/IMG_3638.jpg",
-          "note": ""
+          "note": "你好涨停板"
         }
       ]
     },
@@ -994,22 +994,22 @@ window.MUSEUM = {
         {
           "src": "photos/83581.jpeg",
           "thumb": "thumbs/83581.jpg",
-          "note": ""
+          "note": "手机壁纸生成中"
         },
         {
           "src": "photos/IMG_3661.png",
           "thumb": "thumbs/IMG_3661.jpg",
-          "note": ""
+          "note": "抱歉我没有跳舞天赋怎么办"
         },
         {
           "src": "photos/IMG_3662.png",
           "thumb": "thumbs/IMG_3662.jpg",
-          "note": ""
+          "note": "中央公园朵子闪亮登场"
         },
         {
           "src": "photos/IMG_3664.png",
           "thumb": "thumbs/IMG_3664.jpg",
-          "note": ""
+          "note": "味道还不错哦"
         }
       ]
     },
@@ -1020,12 +1020,12 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_3689.png",
           "thumb": "thumbs/IMG_3689.jpg",
-          "note": ""
+          "note": "可恶的eco"
         },
         {
           "src": "photos/IMG_3693.png",
           "thumb": "thumbs/IMG_3693.jpg",
-          "note": ""
+          "note": "这位是？嘻嘻"
         }
       ]
     },
@@ -1036,22 +1036,22 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_3718.png",
           "thumb": "thumbs/IMG_3718.jpg",
-          "note": ""
+          "note": "来，亲亲这"
         },
         {
           "src": "photos/IMG_3732.png",
           "thumb": "thumbs/IMG_3732.jpg",
-          "note": ""
+          "note": "始祖鸟小帽子批发商"
         },
         {
           "src": "photos/IMG_3737.png",
           "thumb": "thumbs/IMG_3737.jpg",
-          "note": ""
+          "note": "小粉色好看"
         },
         {
           "src": "photos/IMG_3740.png",
           "thumb": "thumbs/IMG_3740.jpg",
-          "note": ""
+          "note": "啊啊啊"
         }
       ]
     },
@@ -1062,12 +1062,12 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_3746.png",
           "thumb": "thumbs/IMG_3746.jpg",
-          "note": ""
+          "note": "亲亲！"
         },
         {
           "src": "photos/IMG_3762.png",
           "thumb": "thumbs/IMG_3762.jpg",
-          "note": ""
+          "note": "展示在左胳膊的moncler"
         }
       ]
     },
@@ -1078,17 +1078,17 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_3791.png",
           "thumb": "thumbs/IMG_3791.jpg",
-          "note": ""
+          "note": "粉色始祖鸟还不错吧"
         },
         {
           "src": "photos/IMG_3800.png",
           "thumb": "thumbs/IMG_3800.jpg",
-          "note": ""
+          "note": "想我啦宝宝"
         },
         {
           "src": "photos/IMG_3801.png",
           "thumb": "thumbs/IMG_3801.jpg",
-          "note": ""
+          "note": "想挠小脚脚"
         }
       ]
     },
@@ -1099,32 +1099,32 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_3809.png",
           "thumb": "thumbs/IMG_3809.jpg",
-          "note": ""
+          "note": "冷崩冷崩"
         },
         {
           "src": "photos/IMG_3810.png",
           "thumb": "thumbs/IMG_3810.jpg",
-          "note": ""
+          "note": "我是淑女"
         },
         {
           "src": "photos/IMG_3816.png",
           "thumb": "thumbs/IMG_3816.jpg",
-          "note": ""
+          "note": "我是大叔"
         },
         {
           "src": "photos/IMG_3817.png",
           "thumb": "thumbs/IMG_3817.jpg",
-          "note": ""
+          "note": "我是兔朱迪"
         },
         {
           "src": "photos/IMG_3821.png",
           "thumb": "thumbs/IMG_3821.jpg",
-          "note": ""
+          "note": "我是美团老鼠"
         },
         {
           "src": "photos/IMG_3826.png",
           "thumb": "thumbs/IMG_3826.jpg",
-          "note": ""
+          "note": "嘿嘿，偷偷买衣服说我，没想到我在偷听吧"
         }
       ]
     },
@@ -1135,12 +1135,12 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_3835.png",
           "thumb": "thumbs/IMG_3835.jpg",
-          "note": ""
+          "note": "还有38天"
         },
         {
           "src": "photos/IMG_3839.png",
           "thumb": "thumbs/IMG_3839.jpg",
-          "note": ""
+          "note": "可爱死了"
         }
       ]
     },
@@ -1151,47 +1151,47 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_3854.png",
           "thumb": "thumbs/IMG_3854.jpg",
-          "note": ""
+          "note": "亲亲，看我心情吧"
         },
         {
           "src": "photos/IMG_3855.png",
           "thumb": "thumbs/IMG_3855.jpg",
-          "note": ""
+          "note": "略略略"
         },
         {
           "src": "photos/IMG_3862.png",
           "thumb": "thumbs/IMG_3862.jpg",
-          "note": ""
+          "note": "姐姐做饭好帅"
         },
         {
           "src": "photos/IMG_3865.png",
           "thumb": "thumbs/IMG_3865.jpg",
-          "note": ""
+          "note": "不要呀！"
         },
         {
           "src": "photos/IMG_3866.png",
           "thumb": "thumbs/IMG_3866.jpg",
-          "note": ""
+          "note": "可以留小冯一条狗命吗"
         },
         {
           "src": "photos/IMG_3868.png",
           "thumb": "thumbs/IMG_3868.jpg",
-          "note": ""
+          "note": "真的好帅呀"
         },
         {
           "src": "photos/IMG_3870.png",
           "thumb": "thumbs/IMG_3870.jpg",
-          "note": ""
+          "note": "颠个勺展示厨艺"
         },
         {
           "src": "photos/IMG_3873.png",
           "thumb": "thumbs/IMG_3873.jpg",
-          "note": ""
+          "note": "对不起姐姐，在也不敢偷吃了"
         },
         {
           "src": "photos/IMG_3889.png",
           "thumb": "thumbs/IMG_3889.jpg",
-          "note": ""
+          "note": "嘻嘻嘻嘻"
         }
       ]
     },
@@ -1202,17 +1202,17 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_3898.png",
           "thumb": "thumbs/IMG_3898.jpg",
-          "note": ""
+          "note": "有点小晕碳"
         },
         {
           "src": "photos/IMG_3899.png",
           "thumb": "thumbs/IMG_3899.jpg",
-          "note": ""
+          "note": "依旧早期可爱"
         },
         {
           "src": "photos/IMG_3907.png",
           "thumb": "thumbs/IMG_3907.jpg",
-          "note": ""
+          "note": "每次咬舌头都很犯规"
         }
       ]
     },
@@ -1223,12 +1223,12 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_3962.jpeg",
           "thumb": "thumbs/IMG_3962.jpg",
-          "note": ""
+          "note": "我也是小袋鼠"
         },
         {
           "src": "photos/IMG_3989.png",
           "thumb": "thumbs/IMG_3989.jpg",
-          "note": ""
+          "note": "小紫色kitty"
         }
       ]
     },
@@ -1239,12 +1239,12 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_4010.png",
           "thumb": "thumbs/IMG_4010.jpg",
-          "note": ""
+          "note": "比心"
         },
         {
           "src": "photos/IMG_4036.png",
           "thumb": "thumbs/IMG_4036.jpg",
-          "note": ""
+          "note": "两个月快乐"
         }
       ]
     },
@@ -1255,12 +1255,12 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_4088.png",
           "thumb": "thumbs/IMG_4088.jpg",
-          "note": ""
+          "note": "今日阳光正好"
         },
         {
           "src": "photos/IMG_4090.jpeg",
           "thumb": "thumbs/IMG_4090.jpg",
-          "note": ""
+          "note": "谢谢宝宝的礼物"
         }
       ]
     },
@@ -1271,32 +1271,32 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_4104.png",
           "thumb": "thumbs/IMG_4104.jpg",
-          "note": ""
+          "note": "爱你"
         },
         {
           "src": "photos/IMG_4110.png",
           "thumb": "thumbs/IMG_4110.jpg",
-          "note": ""
+          "note": "面色红润"
         },
         {
           "src": "photos/IMG_4118.png",
           "thumb": "thumbs/IMG_4118.jpg",
-          "note": ""
+          "note": "困晕了，上个厕所先"
         },
         {
           "src": "photos/IMG_4128.png",
           "thumb": "thumbs/IMG_4128.jpg",
-          "note": ""
+          "note": "依旧美神"
         },
         {
           "src": "photos/IMG_4129.png",
           "thumb": "thumbs/IMG_4129.jpg",
-          "note": ""
+          "note": "啊啊啊啊"
         },
         {
           "src": "photos/IMG_4136.png",
           "thumb": "thumbs/IMG_4136.jpg",
-          "note": ""
+          "note": "完全身材超好"
         }
       ]
     },
@@ -1307,37 +1307,37 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_4148.png",
           "thumb": "thumbs/IMG_4148.jpg",
-          "note": ""
+          "note": "嘻嘻"
         },
         {
           "src": "photos/IMG_4166.png",
           "thumb": "thumbs/IMG_4166.jpg",
-          "note": ""
+          "note": "一眼看到全是腿"
         },
         {
           "src": "photos/IMG_4167.png",
           "thumb": "thumbs/IMG_4167.jpg",
-          "note": ""
+          "note": "ipad视频新视角"
         },
         {
           "src": "photos/IMG_4172.png",
           "thumb": "thumbs/IMG_4172.jpg",
-          "note": ""
+          "note": "可爱死了"
         },
         {
           "src": "photos/IMG_4174.png",
           "thumb": "thumbs/IMG_4174.jpg",
-          "note": ""
+          "note": "爱你"
         },
         {
           "src": "photos/IMG_4175.png",
           "thumb": "thumbs/IMG_4175.jpg",
-          "note": ""
+          "note": "棒棒的"
         },
         {
           "src": "photos/IMG_4177.png",
           "thumb": "thumbs/IMG_4177.jpg",
-          "note": ""
+          "note": "这是啥意思"
         }
       ]
     },
@@ -1348,22 +1348,22 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_4183.png",
           "thumb": "thumbs/IMG_4183.jpg",
-          "note": ""
+          "note": "耍赖宝宝"
         },
         {
           "src": "photos/IMG_4191.png",
           "thumb": "thumbs/IMG_4191.jpg",
-          "note": ""
+          "note": "可爱可爱可爱呀"
         },
         {
           "src": "photos/IMG_4201.png",
           "thumb": "thumbs/IMG_4201.jpg",
-          "note": ""
+          "note": "40？"
         },
         {
           "src": "photos/IMG_4209.png",
           "thumb": "thumbs/IMG_4209.jpg",
-          "note": ""
+          "note": "依旧做饭"
         }
       ]
     },
@@ -1374,12 +1374,12 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_4250.png",
           "thumb": "thumbs/IMG_4250.jpg",
-          "note": ""
+          "note": "好吃吗"
         },
         {
           "src": "photos/IMG_4253.png",
           "thumb": "thumbs/IMG_4253.jpg",
-          "note": ""
+          "note": "哈哈哈哈没想到两边都是环球"
         }
       ]
     },
@@ -1390,12 +1390,12 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_4265.png",
           "thumb": "thumbs/IMG_4265.jpg",
-          "note": ""
+          "note": "记得好好吃饭"
         },
         {
           "src": "photos/IMG_4266.png",
           "thumb": "thumbs/IMG_4266.jpg",
-          "note": ""
+          "note": "冬令时"
         }
       ]
     },
@@ -1406,7 +1406,7 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_4298.png",
           "thumb": "thumbs/IMG_4298.jpg",
-          "note": ""
+          "note": "你听我跟你说"
         }
       ]
     },
@@ -1417,12 +1417,12 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_4322.png",
           "thumb": "thumbs/IMG_4322.jpg",
-          "note": ""
+          "note": "小狗亲亲这"
         },
         {
           "src": "photos/IMG_4346.png",
           "thumb": "thumbs/IMG_4346.jpg",
-          "note": ""
+          "note": "雷霆大白眼"
         }
       ]
     },
@@ -1433,12 +1433,12 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_4356.png",
           "thumb": "thumbs/IMG_4356.jpg",
-          "note": ""
+          "note": "今天有点冷"
         },
         {
           "src": "photos/IMG_4358.png",
           "thumb": "thumbs/IMG_4358.jpg",
-          "note": ""
+          "note": "现在就出发"
         }
       ]
     },
@@ -1449,62 +1449,62 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_4372.png",
           "thumb": "thumbs/IMG_4372.jpg",
-          "note": ""
+          "note": "亲亲"
         },
         {
           "src": "photos/IMG_4383.png",
           "thumb": "thumbs/IMG_4383.jpg",
-          "note": ""
+          "note": "黑糖板栗奶茶降临"
         },
         {
           "src": "photos/IMG_4397.png",
           "thumb": "thumbs/IMG_4397.jpg",
-          "note": ""
+          "note": "这一组简直是"
         },
         {
           "src": "photos/IMG_4398.png",
           "thumb": "thumbs/IMG_4398.jpg",
-          "note": ""
+          "note": "啊"
         },
         {
           "src": "photos/IMG_4399.png",
           "thumb": "thumbs/IMG_4399.jpg",
-          "note": ""
+          "note": "啊啊啊"
         },
         {
           "src": "photos/IMG_4401.png",
           "thumb": "thumbs/IMG_4401.jpg",
-          "note": ""
+          "note": "我要给你买miumiu"
         },
         {
           "src": "photos/IMG_4403.png",
           "thumb": "thumbs/IMG_4403.jpg",
-          "note": ""
+          "note": "可爱"
         },
         {
           "src": "photos/IMG_4404.png",
           "thumb": "thumbs/IMG_4404.jpg",
-          "note": ""
+          "note": "哼"
         },
         {
           "src": "photos/IMG_4409.png",
           "thumb": "thumbs/IMG_4409.jpg",
-          "note": ""
+          "note": "想亲亲亲不到"
         },
         {
           "src": "photos/IMG_4411.png",
           "thumb": "thumbs/IMG_4411.jpg",
-          "note": ""
+          "note": "啊啊啊"
         },
         {
           "src": "photos/IMG_4417.png",
           "thumb": "thumbs/IMG_4417.jpg",
-          "note": ""
+          "note": "想你吗"
         },
         {
           "src": "photos/IMG_4426.jpeg",
           "thumb": "thumbs/IMG_4426.jpg",
-          "note": ""
+          "note": "给自己整哭了哈哈哈"
         }
       ]
     },
@@ -1515,17 +1515,17 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_4452.png",
           "thumb": "thumbs/IMG_4452.jpg",
-          "note": ""
+          "note": "嘻嘻嘻嘻"
         },
         {
           "src": "photos/IMG_4455.png",
           "thumb": "thumbs/IMG_4455.jpg",
-          "note": ""
+          "note": "依旧小脚脚挑衅"
         },
         {
           "src": "photos/IMG_4462.png",
           "thumb": "thumbs/IMG_4462.jpg",
-          "note": ""
+          "note": "偷亲again"
         }
       ]
     },
@@ -1536,12 +1536,12 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_4481.png",
           "thumb": "thumbs/IMG_4481.jpg",
-          "note": ""
+          "note": "啊"
         },
         {
           "src": "photos/IMG_4502.png",
           "thumb": "thumbs/IMG_4502.jpg",
-          "note": ""
+          "note": "rrl遛狗帅女"
         }
       ]
     },
@@ -1557,37 +1557,37 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_4563.png",
           "thumb": "thumbs/IMG_4563.jpg",
-          "note": ""
+          "note": "嘻嘻这次奶茶有礼盒"
         },
         {
           "src": "photos/IMG_4567.png",
           "thumb": "thumbs/IMG_4567.jpg",
-          "note": ""
+          "note": "咋又哭哭啦"
         },
         {
           "src": "photos/IMG_4568.png",
           "thumb": "thumbs/IMG_4568.jpg",
-          "note": ""
+          "note": "又被我感动了吗嘻嘻"
         },
         {
           "src": "photos/IMG_4570.png",
           "thumb": "thumbs/IMG_4570.jpg",
-          "note": ""
+          "note": "宝宝"
         },
         {
           "src": "photos/IMG_4585.png",
           "thumb": "thumbs/IMG_4585.jpg",
-          "note": ""
+          "note": "一脸嫌弃"
         },
         {
           "src": "photos/IMG_4601.png",
           "thumb": "thumbs/IMG_4601.jpg",
-          "note": ""
+          "note": "两个小黄"
         },
         {
           "src": "photos/IMG_4603.png",
           "thumb": "thumbs/IMG_4603.jpg",
-          "note": ""
+          "note": "两只袋鼠"
         }
       ]
     },
@@ -1598,22 +1598,22 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_4618.png",
           "thumb": "thumbs/IMG_4618.jpg",
-          "note": ""
+          "note": "weee小橘子又到了"
         },
         {
           "src": "photos/IMG_4619.png",
           "thumb": "thumbs/IMG_4619.jpg",
-          "note": ""
+          "note": "fuck you"
         },
         {
           "src": "photos/IMG_4620.png",
           "thumb": "thumbs/IMG_4620.jpg",
-          "note": ""
+          "note": "fuck you nigger"
         },
         {
           "src": "photos/IMG_4636.png",
           "thumb": "thumbs/IMG_4636.jpg",
-          "note": ""
+          "note": "想啥呢"
         }
       ]
     },
@@ -1629,42 +1629,42 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_4698.png",
           "thumb": "thumbs/IMG_4698.jpg",
-          "note": ""
+          "note": "！！！！1犯规犯规犯规"
         },
         {
           "src": "photos/IMG_4701.png",
           "thumb": "thumbs/IMG_4701.jpg",
-          "note": ""
+          "note": "嘻嘻"
         },
         {
           "src": "photos/IMG_4706.png",
           "thumb": "thumbs/IMG_4706.jpg",
-          "note": ""
+          "note": "依旧你睡午觉，谁说中美有时差"
         },
         {
           "src": "photos/IMG_4710.png",
           "thumb": "thumbs/IMG_4710.jpg",
-          "note": ""
+          "note": "小眼罩"
         },
         {
           "src": "photos/IMG_4712.png",
           "thumb": "thumbs/IMG_4712.jpg",
-          "note": ""
+          "note": "哎呀！！"
         },
         {
           "src": "photos/IMG_4719.png",
           "thumb": "thumbs/IMG_4719.jpg",
-          "note": ""
+          "note": "你就勾引我吧"
         },
         {
           "src": "photos/IMG_4720.png",
           "thumb": "thumbs/IMG_4720.jpg",
-          "note": ""
+          "note": "得吃麦当劳"
         },
         {
           "src": "photos/IMG_4730.png",
           "thumb": "thumbs/IMG_4730.jpg",
-          "note": ""
+          "note": "肌肉比心"
         }
       ]
     },
@@ -1675,22 +1675,22 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_4737.png",
           "thumb": "thumbs/IMG_4737.jpg",
-          "note": ""
+          "note": "你好，这位是？"
         },
         {
           "src": "photos/IMG_4740.png",
           "thumb": "thumbs/IMG_4740.jpg",
-          "note": ""
+          "note": "原来是可爱的朵子"
         },
         {
           "src": "photos/IMG_4744.png",
           "thumb": "thumbs/IMG_4744.jpg",
-          "note": ""
+          "note": "哼"
         },
         {
           "src": "photos/IMG_4757.png",
           "thumb": "thumbs/IMG_4757.jpg",
-          "note": ""
+          "note": "看来是真好吃"
         }
       ]
     },
@@ -1701,27 +1701,27 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_4761.png",
           "thumb": "thumbs/IMG_4761.jpg",
-          "note": ""
+          "note": "可恶的吸管皮掉进去了"
         },
         {
           "src": "photos/IMG_4769.png",
           "thumb": "thumbs/IMG_4769.jpg",
-          "note": ""
+          "note": "哎呀"
         },
         {
           "src": "photos/IMG_4772.png",
           "thumb": "thumbs/IMG_4772.jpg",
-          "note": ""
+          "note": "谢谢宝宝的礼物！"
         },
         {
           "src": "photos/IMG_4775.png",
           "thumb": "thumbs/IMG_4775.jpg",
-          "note": ""
+          "note": "好看，就得大标"
         },
         {
           "src": "photos/IMG_4778.png",
           "thumb": "thumbs/IMG_4778.jpg",
-          "note": ""
+          "note": "健身，我是认真的"
         }
       ]
     },
@@ -1732,12 +1732,12 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_4792.png",
           "thumb": "thumbs/IMG_4792.jpg",
-          "note": ""
+          "note": "准备做松饼"
         },
         {
           "src": "photos/IMG_4794.png",
           "thumb": "thumbs/IMG_4794.jpg",
-          "note": ""
+          "note": "罗马生菜！"
         }
       ]
     },
@@ -1748,12 +1748,12 @@ window.MUSEUM = {
         {
           "src": "photos/104696.jpeg",
           "thumb": "thumbs/104696.jpg",
-          "note": ""
+          "note": "这位是？"
         },
         {
           "src": "photos/IMG_4817.png",
           "thumb": "thumbs/IMG_4817.jpg",
-          "note": ""
+          "note": "嗯？"
         }
       ]
     },
@@ -1764,62 +1764,62 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_4839.png",
           "thumb": "thumbs/IMG_4839.jpg",
-          "note": ""
+          "note": "比心比心"
         },
         {
           "src": "photos/IMG_4840.png",
           "thumb": "thumbs/IMG_4840.jpg",
-          "note": ""
+          "note": "其实我在ktv"
         },
         {
           "src": "photos/IMG_4842.png",
           "thumb": "thumbs/IMG_4842.jpg",
-          "note": ""
+          "note": "多云转雨"
         },
         {
           "src": "photos/IMG_4843.png",
           "thumb": "thumbs/IMG_4843.jpg",
-          "note": ""
+          "note": "暴雨转晴"
         },
         {
           "src": "photos/IMG_4866.png",
           "thumb": "thumbs/IMG_4866.jpg",
-          "note": ""
+          "note": "困死了，外卖怎么还没到"
         },
         {
           "src": "photos/IMG_4867.png",
           "thumb": "thumbs/IMG_4867.jpg",
-          "note": ""
+          "note": "睡着了"
         },
         {
           "src": "photos/IMG_4878.png",
           "thumb": "thumbs/IMG_4878.jpg",
-          "note": ""
+          "note": "初识恩比德"
         },
         {
           "src": "photos/IMG_4882.png",
           "thumb": "thumbs/IMG_4882.jpg",
-          "note": ""
+          "note": "彻底疯狂"
         },
         {
           "src": "photos/IMG_4900.png",
           "thumb": "thumbs/IMG_4900.jpg",
-          "note": ""
+          "note": "嘻嘻"
         },
         {
           "src": "photos/IMG_4904.png",
           "thumb": "thumbs/IMG_4904.jpg",
-          "note": ""
+          "note": "这个帽子不好看"
         },
         {
           "src": "photos/IMG_4914.png",
           "thumb": "thumbs/IMG_4914.jpg",
-          "note": ""
+          "note": "打包礼物中，谢谢宝宝"
         },
         {
           "src": "photos/IMG_4917.jpeg",
           "thumb": "thumbs/IMG_4917.jpg",
-          "note": ""
+          "note": "有点小帅？"
         }
       ]
     },
@@ -1830,518 +1830,572 @@ window.MUSEUM = {
         {
           "src": "photos/IMG_4919.png",
           "thumb": "thumbs/IMG_4919.jpg",
-          "note": ""
+          "note": "爱你呀"
         },
         {
           "src": "photos/IMG_4941.png",
           "thumb": "thumbs/IMG_4941.jpg",
-          "note": ""
+          "note": "又想我啦"
         },
         {
           "src": "photos/IMG_4945.png",
           "thumb": "thumbs/IMG_4945.jpg",
-          "note": ""
+          "note": "小黄帽"
         }
       ]
     },
     {
       "date": "2026-11-21",
-      "letter": "《还有20天》\n\n还记得上次说，还有二十天的时候会怎么想嘛，哈哈现在就只剩20天了呢。\n\n好像过了感恩节，真的很快了呢。当时很难想象还有20天是什么心情，现在很难想象还有1天是什么心情。\n\n谢谢你昨天和我说的那天，谢谢你愿意告诉我，我的存在之于你的意义。两个小哭包依旧可爱的哭哭。\n\n谢谢你，愿意给我机会爱你，在爱里我收获的远远远远超过我的想象。\n\n我一定一定会做的更好的哦！\n\n我爱你张楚玥\n\n爱你的冯强强",
+      "letter": "《ktv》\n\n再也不去ktv了！[苦涩]\n\n不光摔地下了，嗓子还不舒服，最后结尾还有点不开心。坏坏的。\n\n下次，我和你一起去吧，你你的满分小狗男[旺柴]\n\n不行，今天真的简单写点，明天要考试，得休息了！等你回来我就睡了。明天我会好好补上的。\n\n我爱你张楚玥\n爱你的冯冯\n（记得喝粥）",
+      "photos": []
+    },
+    {
+      "date": "2026-11-22",
+      "letter": "《感恩节》\n\n感恩节假期如期而至，时间只剩19天了，马上进入2星期。我的天呐。\n\n随着飞机上的视频挂断，这两天，视频的时间可能要减少了，还是很震惊可以在飞机上打视频切这么清晰。\n\n当然，虽然很累，但宝宝又可以在雪中的黄石，自由，尽兴的呼吸了。\n\n很开心，我好想也像宝宝说的可以更自由，更独立的支配我的钱了。\n\n真的真的好想你呀！\n\n不行了，好困呀。不知道在说什么了\n\n我真的得睡了\n\n晚安宝宝\n\n我爱你张楚玥\n爱你的冯冯\n\n玩儿的开心！",
       "photos": []
     },
     {
       "date": "2026-11-23",
-      "letter": "",
+      "letter": "《我所期待的》\n\n哈哈哈哈，本来是等你回来的，现在变成想和你逛街了，我好想和你逛街呀宝宝！\n\n还有18天，其实在80天的时候，感觉时间过的好快呀，一转眼10天就过去了，还剩18天却感觉时间好慢好慢，怎么还没到个位数，真的好想你呀，今天简单写一点。\n\n我想谢谢你让我有期待，去努力，去成为更好的自己，迎接着你。谢谢你愿意想着我，谢谢你愿意给我买衣服买吃的，谢谢你包容我的幼稚，谢谢你，张楚玥！\n\n最后祝玩得开心，祝一路顺利！\n\n我爱你张楚玥\n你的冯强强",
       "photos": [
         {
           "src": "photos/IMG_4991.png",
           "thumb": "thumbs/IMG_4991.jpg",
-          "note": ""
+          "note": "收到礼物必须展示"
         },
         {
           "src": "photos/IMG_4998.png",
           "thumb": "thumbs/IMG_4998.jpg",
-          "note": ""
+          "note": "给你一拳"
         },
         {
           "src": "photos/IMG_5001.png",
           "thumb": "thumbs/IMG_5001.jpg",
-          "note": ""
+          "note": "去KTV啦"
         },
         {
           "src": "photos/IMG_5003.png",
           "thumb": "thumbs/IMG_5003.jpg",
-          "note": ""
+          "note": "他是一个满分男"
         },
         {
           "src": "photos/IMG_5004.png",
           "thumb": "thumbs/IMG_5004.jpg",
-          "note": ""
+          "note": "到底几分？"
         },
         {
           "src": "photos/IMG_5007.png",
           "thumb": "thumbs/IMG_5007.jpg",
-          "note": ""
+          "note": "宝宝累累"
         },
         {
           "src": "photos/IMG_5011.png",
           "thumb": "thumbs/IMG_5011.jpg",
-          "note": ""
+          "note": "还是牛肉好吃，不许喝酒"
         },
         {
           "src": "photos/IMG_5012.png",
           "thumb": "thumbs/IMG_5012.jpg",
-          "note": ""
+          "note": "咋能这么美"
         },
         {
           "src": "photos/IMG_5025.png",
           "thumb": "thumbs/IMG_5025.jpg",
-          "note": ""
+          "note": "嘻嘻"
         }
       ]
     },
     {
       "date": "2026-11-24",
-      "letter": "",
+      "letter": "《冻结那时间》\n\n嘻嘻已经听了一整天了，旅游的第一天，有点累但很开心呀。虽然冷冷的但依旧出片，嘻嘻。有人能懂打开手机的那一刻是一个这么美的美女是啥意思。直接晕倒了有感觉吗。\n\n好像时间真的真的过的好慢，明明还有两星期，但觉得很漫长。我现在只想跳过那时间哈哈哈\n\n冻结那爱恋，冻结吻你那瞬间\n\n我需要见你[流泪]\n我都要没灵感了\n\n我爱你张楚玥\n爱你的贝冰冰",
       "photos": [
         {
           "src": "photos/IMG_5029.png",
           "thumb": "thumbs/IMG_5029.jpg",
-          "note": ""
+          "note": "4点睡到12点"
         },
         {
           "src": "photos/IMG_5049.png",
           "thumb": "thumbs/IMG_5049.jpg",
-          "note": ""
+          "note": "感恩节启动！"
         }
       ]
     },
     {
       "date": "2026-11-25",
-      "letter": "",
+      "letter": "《他怎么老是接电话》\n\n已经90天了嘛，omg！你看到的时候我可能睡着了。\n\n哈哈，看到你和朋友玩儿的开心，为你感到开心。今天听到Cecilia说，你怎么上一秒还在和她说话，下一秒已经和手机聊起来了，他怎么随时都接电话呀。\n\n其实是舍不得你多等，答应你不会挂了，答应你一直在，怎么能给老婆丢人呢。\n\n还有两人说，看不得你欺负我，要教我当一个男人，哈哈哈。但我已经是你的小狗男了呀，我舍不得离开你，我不在乎别人觉得我是不是男的，我只在乎你开不开心，幸不幸福。\n\n所以下次告诉他们，只要你想我了，随时给我打电话，无论我是几点，我都会接的。\n\n我爱你张楚玥\n爱你的冯强强",
       "photos": [
         {
           "src": "photos/108746.jpeg",
           "thumb": "thumbs/108746.jpg",
-          "note": ""
+          "note": "小枣枣好吃"
         },
         {
           "src": "photos/IMG_5055.png",
           "thumb": "thumbs/IMG_5055.jpg",
-          "note": ""
+          "note": "嘻嘻"
         },
         {
           "src": "photos/IMG_5056.png",
           "thumb": "thumbs/IMG_5056.jpg",
-          "note": ""
+          "note": "彻底爱上恩比德"
         }
       ]
     },
     {
       "date": "2026-11-26",
-      "letter": "",
+      "letter": "《打个耳洞》\n\n老老的小孩依旧发力，没染过头、没涂过指甲，更没有耳洞。\n\n在宝宝说想带我去打耳洞的时候，我有些许犹豫。让宝宝生气了，是我不好。\n\n我想，两个人的相处总会这样，总会觉得对方有一些做的不那么满意。或者有一些想法，希望对方实现，这绝对绝对不是“事多”。宝宝，你真的不是那个事多的女朋友。我喜欢你对我的要求，喜欢你对我期望，我依然会是哪个尽力满足的冯冯\n\n今天有点困了，老婆大人有空批阅一些dy\n\n我爱你张楚玥\n爱你的冯冯\n我睡啦（晚安）",
       "photos": [
         {
           "src": "photos/IMG_5078.png",
           "thumb": "thumbs/IMG_5078.jpg",
-          "note": ""
+          "note": "撒娇吗"
         }
       ]
     },
     {
       "date": "2026-11-27",
-      "letter": "",
+      "letter": "《三个月快乐宝宝》\n\n越来越像老夫老妻了嘛哈哈，已经三个月月了，不知道是因为马上要见面了还是什么，似乎和之前比，少了些剧情，但多了很多安心。\n\n对了，和爸妈聊好了哦，现在我超级有米的，放心吧宝宝，有米和你出去玩哦。\n\n今天好像很脆弱，不知道为啥，就是特别特别想你，想在你怀里，撒个娇，让你摸摸头\n\n还有两个星期，好长呀，我现在所期待的就是见到你\n\n我爱你张楚玥\n就这么爱你你的冯启航",
       "photos": [
         {
           "src": "photos/IMG_5087.png",
           "thumb": "thumbs/IMG_5087.jpg",
-          "note": ""
+          "note": "茄皇好吃"
         },
         {
           "src": "photos/IMG_5091.png",
           "thumb": "thumbs/IMG_5091.jpg",
-          "note": ""
+          "note": "出发大提顿"
         },
         {
           "src": "photos/IMG_5092.png",
           "thumb": "thumbs/IMG_5092.jpg",
-          "note": ""
+          "note": "美爆"
         },
         {
           "src": "photos/IMG_5096.png",
           "thumb": "thumbs/IMG_5096.jpg",
-          "note": ""
+          "note": "哼"
         },
         {
           "src": "photos/IMG_5098.png",
           "thumb": "thumbs/IMG_5098.jpg",
-          "note": ""
+          "note": "还得是彼得"
         },
         {
           "src": "photos/IMG_5099.png",
           "thumb": "thumbs/IMG_5099.jpg",
-          "note": ""
+          "note": "这个身材，到底在焦虑什么"
         },
         {
           "src": "photos/IMG_5103.png",
           "thumb": "thumbs/IMG_5103.jpg",
-          "note": ""
+          "note": "贵妇穿搭"
         },
         {
           "src": "photos/IMG_5108.png",
           "thumb": "thumbs/IMG_5108.jpg",
-          "note": ""
+          "note": "好看"
         },
         {
           "src": "photos/IMG_5112.png",
           "thumb": "thumbs/IMG_5112.jpg",
-          "note": ""
+          "note": "亲亲嘛"
         },
         {
           "src": "photos/IMG_5122.png",
           "thumb": "thumbs/IMG_5122.jpg",
-          "note": ""
+          "note": "嘟嘟嘟"
         },
         {
           "src": "photos/IMG_5131.png",
           "thumb": "thumbs/IMG_5131.jpg",
-          "note": ""
+          "note": "想你啦"
         },
         {
           "src": "photos/IMG_5134.png",
           "thumb": "thumbs/IMG_5134.jpg",
-          "note": ""
+          "note": "嘿嘿"
         },
         {
           "src": "photos/IMG_5139.png",
           "thumb": "thumbs/IMG_5139.jpg",
-          "note": ""
+          "note": "想吃小脚脚"
         },
         {
           "src": "photos/IMG_5141.png",
           "thumb": "thumbs/IMG_5141.jpg",
-          "note": ""
+          "note": "洗个澡吧嘻嘻"
         },
         {
           "src": "photos/IMG_5143.png",
           "thumb": "thumbs/IMG_5143.jpg",
-          "note": ""
+          "note": "嘿嘿"
         },
         {
           "src": "photos/IMG_5148.png",
           "thumb": "thumbs/IMG_5148.jpg",
-          "note": ""
+          "note": "彼得看看你干的好事"
         },
         {
           "src": "photos/IMG_5151.png",
           "thumb": "thumbs/IMG_5151.jpg",
-          "note": ""
+          "note": "？？？"
         }
       ]
     },
     {
       "date": "2026-11-28",
-      "letter": "",
+      "letter": "《纽约真好》\n\n说好的从来不落，今天迟到了第一次，但也算没晚吧，抱歉宝宝。\n\n其实今天只觉得你在纽约真好，和你异地恋之前，没想过12小时时差其实是一个好事，这是如果对方醒着的时候你在后半夜，这实在是扛不住。\n\n今天是不是累累的，谢谢宝宝愿意体谅我，今天就简单写点哦\n\n我爱你张楚玥\n爱你的冯冯",
       "photos": [
         {
           "src": "photos/110237.jpeg",
           "thumb": "thumbs/110237.jpg",
-          "note": ""
+          "note": "大提顿"
         },
         {
           "src": "photos/IMG_5163.png",
           "thumb": "thumbs/IMG_5163.jpg",
-          "note": ""
+          "note": "怎么变成我洗澡了"
         },
         {
           "src": "photos/IMG_5174.png",
           "thumb": "thumbs/IMG_5174.jpg",
-          "note": ""
+          "note": "可恶的始祖鸟，断码"
         },
         {
           "src": "photos/IMG_5176.png",
           "thumb": "thumbs/IMG_5176.jpg",
-          "note": ""
+          "note": "嘻嘻，谢谢宝宝！"
         },
         {
           "src": "photos/IMG_5180.png",
           "thumb": "thumbs/IMG_5180.jpg",
-          "note": ""
+          "note": "3个月快乐，老朵"
         },
         {
           "src": "photos/IMG_5183.png",
           "thumb": "thumbs/IMG_5183.jpg",
-          "note": ""
+          "note": "抽木条小游戏"
         }
       ]
     },
     {
       "date": "2026-11-29",
-      "letter": "",
+      "letter": "《发烧了》\n最近写的有点简单，抱歉宝宝。\n签证、复习、考试、英语四座大山相当烦人，结果还生病了。很糟糕，实在是没啥力气。\n\n很想你，那天想让你摸摸头也是因为这个吧，好累呀[捂脸]\n\n没到期末都很累，但还好有你在，我爱你宝宝虽然我们都累累的但都有成长哦。\n\n嘻嘻，这个美签在约不上我要氪金了，烦。\n\n我爱你张楚玥\n爱你的小病冯",
       "photos": [
         {
           "src": "photos/110491.jpeg",
           "thumb": "thumbs/110491.jpg",
-          "note": ""
+          "note": "！！！"
         },
         {
           "src": "photos/IMG_5192.png",
           "thumb": "thumbs/IMG_5192.jpg",
-          "note": ""
+          "note": "小木屋有点冷"
         },
         {
           "src": "photos/IMG_5201.png",
           "thumb": "thumbs/IMG_5201.jpg",
-          "note": ""
+          "note": "嘻嘻"
         },
         {
           "src": "photos/IMG_5202.png",
           "thumb": "thumbs/IMG_5202.jpg",
-          "note": ""
+          "note": "同款，就想和宝宝穿同款"
         },
         {
           "src": "photos/IMG_5210.png",
           "thumb": "thumbs/IMG_5210.jpg",
-          "note": ""
+          "note": "嘻嘻"
         },
         {
           "src": "photos/IMG_5214.png",
           "thumb": "thumbs/IMG_5214.jpg",
-          "note": ""
+          "note": "我是朵朵你记住"
         }
       ]
     },
     {
       "date": "2026-11-30",
-      "letter": "",
+      "letter": "《不知道写啥了，有点害怕》\n\n不知道为啥，好奇怪，最近真的有点不知道为啥，可能因为马上要见面了，但又要等10天吧，所以真的不知道写啥了哈哈哈哈。想说的得加见面说吧，老夫老妻的幸福好像就是不知道说啥了，或许需要见面才能找回我的矫情的又不咋地的文采，嘻嘻其实就是想你啦。期待见面，又害怕。想知道见面那天穿成啥样你才会满意哦。以及想知道100天的礼物，确实有点不知道送啥了，有点小焦虑呀。谢谢宝宝，谢谢你这两天在我生病的时候可以包容我，今天已经好很多了，肯定是你昨天说的有起作用了。\n我爱你张楚玥\n爱你的fengfeng",
       "photos": [
         {
           "src": "photos/IMG_5217.png",
           "thumb": "thumbs/IMG_5217.jpg",
-          "note": ""
+          "note": "早饭时间到"
         },
         {
           "src": "photos/IMG_5225.png",
           "thumb": "thumbs/IMG_5225.jpg",
-          "note": ""
+          "note": "感谢老公送的奶"
         }
       ]
     },
     {
       "date": "2026-12-01",
-      "letter": "",
+      "letter": "《取向》\n\n哈哈，今天聊了好多和取向有关的话题，很开心呀。我还挺喜欢的，对于这些事有好奇感觉属于人之常情哈哈，还想接着聊。\n\n首先我想澄清一下，我觉得他们现在没有了，而且上次我问也是在一个相当相当特殊的情况下，所以如果可以的话，就当撤回了呗。\n\n然后，其实关于取向，虽然我很确定我是对同性没有任何感受的，但我也真的尊重不同的，所以我觉得也都很正常，不用担心你和我说关于这方面的事情我会有看法，我很愿意和你聊。\n\n当然呢，如果你有想学习的，我也可以和你一起探索哦，不是我们不用学，就像第一次，我会觉得很痛，其实就是在过程中找自己舒服的方式，同时尊重对方的感受。\n\n所以如果你想操一下，就叫我，我在的，还是挺好玩儿的。\n\n我爱你张楚玥\n爱你的冯强\n\n真的很快了哦，准备好了吗\n（刚刚想问，所以东子会同意吗）",
       "photos": [
         {
           "src": "photos/IMG_5234.png",
           "thumb": "thumbs/IMG_5234.jpg",
-          "note": ""
+          "note": "我叫彼得你记住"
         },
         {
           "src": "photos/IMG_5240.png",
           "thumb": "thumbs/IMG_5240.jpg",
-          "note": ""
+          "note": "嗯？"
         },
         {
           "src": "photos/IMG_5242.png",
           "thumb": "thumbs/IMG_5242.jpg",
-          "note": ""
+          "note": "可爱死了"
         },
         {
           "src": "photos/IMG_5244.png",
           "thumb": "thumbs/IMG_5244.jpg",
-          "note": ""
+          "note": "想我了吗宝宝"
         },
         {
           "src": "photos/IMG_5247.png",
           "thumb": "thumbs/IMG_5247.jpg",
-          "note": ""
+          "note": "我是农村的"
         }
       ]
     },
     {
       "date": "2026-12-02",
-      "letter": "",
+      "letter": "《100天快乐》\n\n张楚玥你好，100天快乐。\n\n这两天，好像我们都不约而同的感到有一点点害怕，甚至有点焦虑。我想打破原有的生活状态，有一个好久不见的“最熟悉的陌生人”要进入你的生活，身边，是会感到害怕的，这很正常。\n\n昨天晚上，我还小小放肆，小小开玩笑是的上了一下对抗路。\n\n你说，一百天了，我们是不是有点淡了？\n\n我想其实不是的，就像宫崎骏说的，和真正爱的人在一起，是不会腻的。\n\n从一个月，到两个月，到三个月，现在是100天。还有7天，请相信，我们会发现一个有一点不一样但值得爱的彼此。\n\n让我们一起做一个淡淡的做浓事情的情侣吧\n\n下一个计时器，从100-1000\n\n我爱你张楚玥\n爱你的冯启航",
       "photos": [
         {
           "src": "photos/IMG_5269.png",
           "thumb": "thumbs/IMG_5269.jpg",
-          "note": ""
+          "note": "纽约在我脚下"
         },
         {
           "src": "photos/IMG_5273.png",
           "thumb": "thumbs/IMG_5273.jpg",
-          "note": ""
+          "note": "嘻嘻啃指甲被我发现了"
         }
       ]
     },
     {
       "date": "2026-12-03",
-      "letter": "",
+      "letter": "《一星期》\n\n真的想你啦，还有一个星期了。\n\n我真的要见你了，马上了，要没有灵感写了咋办宝宝。\n\n昨天也是狠狠睡了一觉，时差错的很离谱呀\n\n想你了\n想你了\n\n我爱你张楚玥\n\n爱你的冯启航",
       "photos": [
         {
           "src": "photos/IMG_5276.png",
           "thumb": "thumbs/IMG_5276.jpg",
-          "note": ""
+          "note": "嗯啊啊~~"
         },
         {
           "src": "photos/IMG_5278.png",
           "thumb": "thumbs/IMG_5278.jpg",
-          "note": ""
+          "note": "嘻嘻"
         },
         {
           "src": "photos/IMG_5280.png",
           "thumb": "thumbs/IMG_5280.jpg",
-          "note": ""
+          "note": "我喜欢看你笑"
         },
         {
           "src": "photos/IMG_5282.png",
           "thumb": "thumbs/IMG_5282.jpg",
-          "note": ""
+          "note": "你笑起来好迷人"
         },
         {
           "src": "photos/IMG_5283.png",
           "thumb": "thumbs/IMG_5283.jpg",
-          "note": ""
+          "note": "好美r"
         },
         {
           "src": "photos/IMG_5286.png",
           "thumb": "thumbs/IMG_5286.jpg",
-          "note": ""
+          "note": "嘻嘻"
         },
         {
           "src": "photos/IMG_5289.png",
           "thumb": "thumbs/IMG_5289.jpg",
-          "note": ""
+          "note": "嘻嘻"
         },
         {
           "src": "photos/IMG_5290.png",
           "thumb": "thumbs/IMG_5290.jpg",
-          "note": ""
+          "note": "美死了"
         },
         {
           "src": "photos/IMG_5306.png",
           "thumb": "thumbs/IMG_5306.jpg",
-          "note": ""
+          "note": "模仿小冯拍照"
         }
       ]
     },
     {
       "date": "2026-12-04",
-      "letter": "",
+      "letter": "《“对不起”》\n今天又添麻烦了，以后做一个添麻烦记账簿，到时候翻出来看看小冯冯有多蠢。我会还的宝宝，我都会还你的。\n\n我没有想给你添麻烦哦宝宝，昨天对不起。\n\n我想，感情里的许多失望，似乎都不是突然发生的。它们藏在一次次看似“无关紧要”的小事里。最初，她会认真告诉你自己介意什么，会仔细解释某件事为什么让她不舒服，也会在你道歉以后，愿意再相信一次。可当同样的事情反复出现，她便开始犹豫，是否还需要把那些话重新说一遍。不是她不知道该怎么表达，而是有些话重复得太多，连开口本身都变成了一件令人疲倦的事。\n\n当然，两个人相处，总会有做得不够好的时候。习惯需要时间改变，生活也不可能因为一句承诺，就从此没有差错。我并不觉得一段感情应该靠反复提醒来维持，更不应该因为某一次没有做到，就否定一个人的全部。只是当对方已经认真地向你表达过某件事，下一次再遇到相似的情形时，能不能稍微停下来想一想，她曾经为什么会因此难过？有些改变其实并不复杂，可能只是提前一些出门，记住她交代过的小事，或者在答应之前，多花一点心思考虑自己能否做到。\n\n我越来越觉得，道歉和改变之间，其实隔着一段需要用行动走过的距离。道歉的时候，我们很容易说出自己知道错了，也很容易许下下一次不会再犯的承诺。可真正让一个人安心的，往往不是那些当下说得多么诚恳的话，而是在下一次没有人提醒的时候，你依然记得她曾经在意过什么。\n\n她不是一定要你低头认错，也不是希望你永远不犯错。她只是希望，自己曾经认真说过的话，你能放在心上；那些曾经让她难过的事情，下一次真的能够不再发生。\n\n一段感情里，让人觉得踏实的改变，往往没有多么轰轰烈烈。只是某一天，你突然发现，以前总需要自己提醒的事情，对方已经悄悄记住了。那一刻，她或许什么也不会说，只是在心里轻轻松了一口气。\n\n以上是我的反思，可能我还没有做的很好。希望我可以做到。\n\n我爱你张楚玥\n爱你的冯启航",
       "photos": [
         {
           "src": "photos/IMG_5325.png",
           "thumb": "thumbs/IMG_5325.jpg",
-          "note": ""
+          "note": "比心时间到"
         },
         {
           "src": "photos/IMG_5329.png",
           "thumb": "thumbs/IMG_5329.jpg",
-          "note": ""
+          "note": "笑啥呢"
         }
       ]
     },
     {
       "date": "2026-12-05",
-      "letter": "",
+      "letter": "《》",
       "photos": [
         {
           "src": "photos/IMG_5342.png",
           "thumb": "thumbs/IMG_5342.jpg",
-          "note": ""
+          "note": "李太白好吃吗"
         },
         {
           "src": "photos/IMG_5343.png",
           "thumb": "thumbs/IMG_5343.jpg",
-          "note": ""
+          "note": "要求舍友家了"
         },
         {
           "src": "photos/IMG_5349.png",
           "thumb": "thumbs/IMG_5349.jpg",
-          "note": ""
+          "note": "舍友能不能不回来"
         }
       ]
     },
     {
+      "date": "2026-12-06",
+      "letter": "《还有5天》\n\n今天惨惨的，也是非常坏，可恶的教授，太糟糕了，必须狠狠让chat骂他。\n\n今天你和我说了你大一的故事，我在那一刻，就很想在你身边。我想，爱一个人就是如此吧，无法看到她处在可能的危险之中，当有这种可能的情况出现，就会紧张，就会害怕，会本能的想挡在她身前，心里想，要是我在就好了。\n\n宝宝，虽然我还没那么有能力，但在遇到危险的时候，我会在你身前的，或许我也会害怕，但我也会尽我所能保护你的。\n\n我爱你张楚玥\n爱你的冯强\n（虽然还是尽量没危险更好啦，所以，请一定一定保护好自己，其他事情都没那么重要，我爱你。我也会努力在更多方面变得可以在你身前的，虽然你自己很棒全部能解决。）",
+      "photos": []
+    },
+    {
       "date": "2026-12-07",
-      "letter": "",
+      "letter": "《英语大作战》\n\n再次狠狠英语聊天，好玩儿。感觉英语水平有点进步哈哈。\n\n今天又闯祸了，但好在能补救。又惹宝宝生气了，坏坏的。但很开心能和你这么聊天，我很喜欢哦。我想对于我，从来不是不生气，或者没有情绪哦。一个能体察别人细微的情绪变化的人，一定是一个自身情绪很敏感的人，自我是观察别人的镜子嘛，相信你有同样的体会。\n\n但对于我来说，其实和感受情绪同样重要的是，如何表达。我想，可能对于我，对于爱的人，保有一份克制，或者是尽量站在她的角度的考量，是我习惯的方式。而对于宝宝，在想表达的时候，尽情释放，暂时不用考虑对方，正是你爱之信任的体现。所以谢谢你愿意像我展示你的开心或是不开心，你的一切，我都喜欢。不是开玩笑的，在你的情绪中，我感受到害怕与被信任共存。所以请依旧，随心所欲的向我展示你自己就好，我一直在。\n\n我爱你张楚玥\n爱你的冯冯\n\n（最后，相信我一次，我们的礼物肯定不一样，请接着期待一下，哪怕期待万一一样的相视一笑呢[旺柴]）",
       "photos": [
         {
           "src": "photos/IMG_5372.png",
           "thumb": "thumbs/IMG_5372.jpg",
-          "note": ""
+          "note": "想捏冯强的小鸟鸟"
         },
         {
           "src": "photos/IMG_5376.png",
           "thumb": "thumbs/IMG_5376.jpg",
-          "note": ""
+          "note": "想我了"
         },
         {
           "src": "photos/IMG_5425.png",
           "thumb": "thumbs/IMG_5425.jpg",
-          "note": ""
+          "note": "对不起吗"
         }
       ]
     },
     {
       "date": "2026-12-08",
-      "letter": "",
+      "letter": "《last day》\n\n真的到了最后一天了，恭喜宝宝，完成了最后的final，考完就已经很棒了呀。\n\n没想到，最后一天竟然收到了礼物！太惊讶了，真的真的很感动。\n\n现在想想，当时说的108天，真的变成了还有两天的现实，我虽然紧张，但我更想你。\n\n不多说了，更多的话留给当面说。\n\n我爱你张楚玥\n爱你的冯冯",
       "photos": [
         {
           "src": "photos/IMG_5437.png",
           "thumb": "thumbs/IMG_5437.jpg",
-          "note": ""
+          "note": "楚门的朵朵"
         },
         {
           "src": "photos/IMG_5446.png",
           "thumb": "thumbs/IMG_5446.jpg",
-          "note": ""
+          "note": "同款表情包"
         },
         {
           "src": "photos/IMG_5456.png",
           "thumb": "thumbs/IMG_5456.jpg",
-          "note": ""
+          "note": "爱你"
         }
       ]
     },
     {
       "date": "2026-12-09",
-      "letter": "",
+      "letter": "《明天见》\n\n宝宝，本来想等你到了，再睡。但真的困困了。\n\n这回真的是明天见，说了这么多次，哈哈。\n\n我想虽然我很害怕，但我更期待见你，花，奶茶，吃饭。一切都等你，我也在等你。\n\n我爱你张楚玥\n爱你的冯冯\n晚安",
       "photos": [
         {
           "src": "photos/IMG_5468.png",
           "thumb": "thumbs/IMG_5468.jpg",
-          "note": ""
+          "note": "宝宝下次我一定点餐具"
         },
         {
           "src": "photos/IMG_5476.png",
           "thumb": "thumbs/IMG_5476.jpg",
-          "note": ""
+          "note": "亲亲"
         },
         {
           "src": "photos/IMG_5486.png",
           "thumb": "thumbs/IMG_5486.jpg",
-          "note": ""
+          "note": "原来期待一个人赢是这样的"
         },
         {
           "src": "photos/IMG_5489.png",
           "thumb": "thumbs/IMG_5489.jpg",
-          "note": ""
+          "note": "da乱入"
         },
         {
           "src": "photos/IMG_5490.png",
           "thumb": "thumbs/IMG_5490.jpg",
-          "note": ""
+          "note": "你能赢我吗"
         },
         {
           "src": "photos/IMG_5492.png",
           "thumb": "thumbs/IMG_5492.jpg",
-          "note": ""
+          "note": "组员简直闹麻了"
         },
         {
           "src": "photos/IMG_5505.png",
           "thumb": "thumbs/IMG_5505.jpg",
-          "note": ""
+          "note": "对不起吗，又搞错了"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "letter": "",
+      "photos": [
+        {
+          "src": "photos/IMG_5510.jpg",
+          "thumb": "thumbs/IMG_5510.jpg",
+          "note": "我要训练不尴尬"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "letter": "",
+      "photos": [
+        {
+          "src": "photos/IMG_5511.jpg",
+          "thumb": "thumbs/IMG_5511.jpg",
+          "note": "最后一顿辣椒炒肉"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "letter": "",
+      "photos": [
+        {
+          "src": "photos/IMG_5512.jpg",
+          "thumb": "thumbs/IMG_5512.jpg",
+          "note": "拜拜纽约"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "letter": "",
+      "photos": [
+        {
+          "src": "photos/IMG_5513.jpg",
+          "thumb": "thumbs/IMG_5513.jpg",
+          "note": "这只是姐的日常"
         }
       ]
     }
